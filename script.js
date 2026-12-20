@@ -721,7 +721,7 @@
   const TEXT = [
     "Sắp đến ngày lễ giáng sinh, trời đã bắt đầu lạnh rùi Minh nhớ mặc áo ấm vào nhaaaaa ♡!",
     "Gửi tới Minh một vài lời chúc nho nhỏ. Chúc Minh có một giáng sinh an lành, ấm áp, ngập tràn những yêu thương và cùng những điều hạnh phúc nhất. Mong Minh sẽ luôn nở nụ cười xinh trên môi, và mong rằng những điều tốt đẹp sẽ đến bên Minh nha.",
-    "TIỆN THỂ CHO T VAY 5 LỐP LUÔN NHÉ.CẢM ƠN :)) ",
+    "TIỆN THỂ CHO T VAY 5 LỐP LUÔN NHÉ.CẢM ƠN TRC :)) ",
   ];
   const outs = ["t1", "t2", "t3"].map($);
   let typeTimer = 0;
